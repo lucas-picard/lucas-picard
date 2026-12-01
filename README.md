@@ -21,7 +21,31 @@ Mes dépôts présentent mes projets et mon évolution en programmation.
 
 [Voir mes dépôts](https://github.com/lucas-picard?tab=repositories)
 
-**Technologies :** Python · Java · C++ · C# · JavaScript · HTML/CSS · Git · Linux · Arduino · ESP32
+## Technologies
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+![VSCode](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-101010?style=for-the-badge&logo=unity&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-C51A4A?style=for-the-badge&logo=raspberry-pi&logoColor=white)
+![PCB](https://img.shields.io/badge/PCB_Design-2C3E50?style=for-the-badge&logo=circuit-board&logoColor=white)
+![Electronique](https://img.shields.io/badge/Electronique-FFB300?style=for-the-badge&logo=microchip&logoColor=black)
+![Réseau](https://img.shields.io/badge/Réseau-34495E?style=for-the-badge&logo=cisco&logoColor=white)
+![Cybersécurité](https://img.shields.io/badge/Cyber_Sec-D32F2F?style=for-the-badge&logo=kali-linux&logoColor=white)
+
+</div>
 
 ## Profils de programmation
 
