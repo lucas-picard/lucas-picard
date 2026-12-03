@@ -16,7 +16,7 @@ Sur mon GitHub, tu trouveras mes projets personnels, des exercices de programmat
 
 <div align="center">
 
-[![Découvrir mes dépôts](https://img.shields.io/badge/Découvrir-mes_dépôts-0d1f6e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lucas-picard?tab=repositories)
+[![Découvrir mes dépôts](https://img.shields.io/badge/D%C3%A9couvrir-mes_d%C3%A9p%C3%B4ts-0d1f6e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lucas-picard?tab=repositories)
 
 </div>
 
@@ -39,9 +39,10 @@ Sur mon GitHub, tu trouveras mes projets personnels, des exercices de programmat
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-C51A4A?style=for-the-badge&logo=raspberry-pi&logoColor=white)
-![Électronique](https://img.shields.io/badge/Électronique-FFB300?style=for-the-badge&logo=microchip&logoColor=black)
-![Réseaux](https://img.shields.io/badge/Réseaux-34495E?style=for-the-badge&logo=cisco&logoColor=white)
-![Cybersécurité](https://img.shields.io/badge/Cybersécurité-D32F2F?style=for-the-badge&logo=kalilinux&logoColor=white)
+![PCB](https://img.shields.io/badge/PCB_Design-2C3E50?style=for-the-badge)
+![Électronique](https://img.shields.io/badge/%C3%89lectronique-FFB300?style=for-the-badge&logo=microchip&logoColor=black)
+![Réseaux](https://img.shields.io/badge/R%C3%A9seaux-34495E?style=for-the-badge&logo=cisco&logoColor=white)
+![Cybersécurité](https://img.shields.io/badge/Cybers%C3%A9curit%C3%A9-D32F2F?style=for-the-badge&logo=kalilinux&logoColor=white)
 
 </div>
 
@@ -49,11 +50,11 @@ Sur mon GitHub, tu trouveras mes projets personnels, des exercices de programmat
 
 <div align="center">
 
-[![Codewars](https://img.shields.io/badge/Codewars-Looskas-B1361E?style=for-the-badge&logo=codewars&logoColor=white)](https://www.codewars.com/users/Looskas)
-[![Root-Me](https://img.shields.io/badge/ROOT--ME-Profil-0A0E27?style=for-the-badge&labelColor=00D4AA)](https://www.root-me.org/Looskas?lang=fr#698699e698ea6cd6b43b8bb3b92f584a)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-picard-7b0342362/)
-[![Discord](https://img.shields.io/badge/Discord-Rejoindre-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/3J7dRkyn9N)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visiter-00D4FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://picardlucas.com)
+[![Codewars](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.codewars.com%2Fapi%2Fv1%2Fusers%2FLooskas&query=%24.ranks.overall.name&label=CODEWARS&style=for-the-badge&color=B1361E&logo=codewars&logoColor=white)](https://www.codewars.com/users/Looskas)
+[![Root-Me](https://img.shields.io/badge/ROOT--ME-CHALLENGES-0A0E27?style=for-the-badge&labelColor=00D4AA)](https://www.root-me.org/Looskas?lang=fr#698699e698ea6cd6b43b8bb3b92f584a)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profil-0A0E27?style=for-the-badge&logo=linkedin&logoColor=00D4FF)](https://www.linkedin.com/in/lucas-picard-7b0342362/)
+[![Discord](https://img.shields.io/badge/Discord-Serveur-0A0E27?style=for-the-badge&logo=discord&logoColor=00D4FF)](https://discord.gg/3J7dRkyn9N)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Site-0A0E27?style=for-the-badge&logo=googlechrome&logoColor=00D4FF)](https://picardlucas.com)
 
 </div>
 
