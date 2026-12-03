@@ -50,11 +50,12 @@ Sur mon GitHub, tu trouveras mes projets personnels, des exercices de programmat
 
 <div align="center">
 
-[![Codewars](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.codewars.com%2Fapi%2Fv1%2Fusers%2FLooskas&query=%24.ranks.overall.name&label=CODEWARS&style=for-the-badge&color=B1361E&logo=codewars&logoColor=white)](https://www.codewars.com/users/Looskas)
-[![Root-Me](https://img.shields.io/badge/ROOT--ME-CHALLENGES-0A0E27?style=for-the-badge&labelColor=00D4AA)](https://www.root-me.org/Looskas?lang=fr#698699e698ea6cd6b43b8bb3b92f584a)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profil-0A0E27?style=for-the-badge&logo=linkedin&logoColor=00D4FF)](https://www.linkedin.com/in/lucas-picard-7b0342362/)
-[![Discord](https://img.shields.io/badge/Discord-Serveur-0A0E27?style=for-the-badge&logo=discord&logoColor=00D4FF)](https://discord.gg/3J7dRkyn9N)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Site-0A0E27?style=for-the-badge&logo=googlechrome&logoColor=00D4FF)](https://picardlucas.com)
+[![Codewars](https://img.shields.io/badge/CODEWARS-0D1117?style=for-the-badge&logo=codewars&logoColor=B1361E)](https://www.codewars.com/users/Looskas)
+[![Root-Me](https://img.shields.io/badge/ROOT--ME-0D1117?style=for-the-badge&logo=hackthebox&logoColor=00D4AA)](https://www.root-me.org/Looskas?lang=fr#698699e698ea6cd6b43b8bb3b92f584a)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/lucas-picard-7b0342362/)
+
+[![Discord](https://img.shields.io/badge/DISCORD-0D1117?style=for-the-badge&logo=discord&logoColor=5865F2)](https://discord.gg/3J7dRkyn9N)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-0D1117?style=for-the-badge&logo=googlechrome&logoColor=00D4FF)](https://picardlucas.com)
 
 </div>
 
