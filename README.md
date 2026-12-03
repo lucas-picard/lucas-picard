@@ -10,13 +10,13 @@
 
 Étudiant en **Bac Pro CIEL**, je m’intéresse au développement, à l’électronique et à la cybersécurité. J’apprends aussi en autodidacte, à travers mes projets et mes expérimentations.
 
-## Mes projets GitHub
+## Mon GitHub
 
-Mes dépôts présentent mes projets et mon évolution en programmation.
+Sur mon GitHub, tu trouveras mes projets personnels, des exercices de programmation et des expérimentations autour du développement, de l’électronique et de la cybersécurité.
 
 <div align="center">
 
-[![Voir mes dépôts](https://img.shields.io/badge/Explorer-mes_dépôts-0d1f6e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lucas-picard?tab=repositories)
+[![Découvrir mes dépôts](https://img.shields.io/badge/Découvrir-mes_dépôts-0d1f6e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lucas-picard?tab=repositories)
 
 </div>
 
@@ -45,19 +45,15 @@ Mes dépôts présentent mes projets et mon évolution en programmation.
 
 </div>
 
-## Mes profils et contacts
+## Profils et contacts
 
 <div align="center">
 
 [![Codewars](https://img.shields.io/badge/Codewars-Looskas-B1361E?style=for-the-badge&logo=codewars&logoColor=white)](https://www.codewars.com/users/Looskas)
-[![Root-Me](https://img.shields.io/badge/Root--Me-Profil-2E8B57?style=for-the-badge)](https://www.root-me.org/Looskas?lang=fr#698699e698ea6cd6b43b8bb3b92f584a)
+[![Root-Me](https://img.shields.io/badge/ROOT--ME-Profil-0A0E27?style=for-the-badge&labelColor=00D4AA)](https://www.root-me.org/Looskas?lang=fr#698699e698ea6cd6b43b8bb3b92f584a)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-picard-7b0342362/)
 [![Discord](https://img.shields.io/badge/Discord-Rejoindre-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/3J7dRkyn9N)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visiter-00D4FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://picardlucas.com)
-
-<br>
-
-[![Rang Codewars](https://www.codewars.com/users/Looskas/badges/large)](https://www.codewars.com/users/Looskas)
 
 </div>
 
@@ -73,8 +69,8 @@ Mes dépôts présentent mes projets et mon évolution en programmation.
 
 <div align="center">
 
-![Visites du profil](https://komarev.com/ghpvc/?username=lucas-picard&style=for-the-badge&color=00d4ff&label=VISITES)
-![Abonnés GitHub](https://img.shields.io/badge/dynamic/json?color=00d4ff&labelColor=0a0e27&label=FOLLOWERS&query=followers&url=https%3A%2F%2Fapi.github.com%2Fusers%2Flucas-picard&style=for-the-badge&logo=github&logoColor=ffffff)
+![Visiteurs](https://komarev.com/ghpvc/?username=lucas-picard&style=for-the-badge&color=00d4ff&label=VISITEURS)
+![Followers](https://img.shields.io/badge/dynamic/json?color=00d4ff&labelColor=0a0e27&label=FOLLOWERS&query=followers&url=https%3A%2F%2Fapi.github.com%2Fusers%2Flucas-picard&style=for-the-badge&logo=github&logoColor=ffffff)
 
 </div>
 
